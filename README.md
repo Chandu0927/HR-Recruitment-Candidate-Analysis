@@ -57,6 +57,14 @@ KPI Cards
 - Total Applications: 506
 - Total Interviews: 822
 
+Dashboard Preview
+
+"HR Dashboard" (hr_dashboard.png)
+
+Data Model
+
+"HR Data Model" (hr_data_model.png)
+
 Visualizations
 
 - Application Status Distribution
@@ -66,9 +74,14 @@ Visualizations
 - Applications by Interview Count
 - Candidate Rating Distribution
 
-Filters
+Python Visualization Previews
 
-- Department Filter
+- application_status.png
+- department_jobs.png
+- offer_status.png
+- interview_score_distribution.png
+- interview_count.png
+- candidate_rating.png
 
 Key Highlights
 
