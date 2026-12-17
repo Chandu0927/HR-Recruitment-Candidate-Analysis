@@ -59,12 +59,13 @@ KPI Cards
 
 Dashboard Preview
 
-"HR Dashboard" (hr_dashboard.png)
+"## Power BI Dashboard
 
-Data Model
+![HR Dashboard](./hr_dashboard.png)
 
-"HR Data Model" (hr_data_model.png)
+## Data Model
 
+![HR Data Model](./hr_data_model.png)
 Visualizations
 
 - Application Status Distribution
